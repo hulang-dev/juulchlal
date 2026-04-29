@@ -1,0 +1,111 @@
+<html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <title>Захиалга өгөх | Nomad Travel</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f4f4f4; color: #333; }
+        nav { background: #004d40; padding: 15px; text-align: center; }
+        nav a { color: white; margin: 0 20px; text-decoration: none; font-weight: bold; }
+        
+        .container { max-width: 1000px; margin: 30px auto; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1, h2 { text-align: center; color: #004d40; }
+
+        table { width: 100%; border-collapse: collapse; margin-bottom: 40px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background: #00796b; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+
+        .booking-form { background: #e0f2f1; padding: 30px; border-radius: 10px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        
+        .btn-submit { 
+            background: #ff5722; color: white; border: none; padding: 15px; 
+            width: 100%; font-size: 1.1rem; font-weight: bold; cursor: pointer; 
+            border-radius: 5px; transition: 0.3s;
+        }
+        .btn-submit:hover { background: #e64a19; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Нүүр</a>
+        <a href="destinations.html">Аяллын чиглэл</a>
+        <a href="booking.html">Захиалга</a>
+    </nav>
+
+    <div class="container">
+        <h1>Аяллын үнийн санал</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Аяллын чиглэл</th>
+                    <th>Хугацаа</th>
+                    <th>Үнэ (1 хүн)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Япон (Токио - Киото)</td><td>7 хоног</td><td>4,500,000₮</td></tr>
+                <tr><td>2</td><td>Тайланд (Пхукет арал)</td><td>10 хоног</td><td>3,200,000₮</td></tr>
+                <tr><td>3</td><td>Швейцар (Альпийн нуруу)</td><td>8 хоног</td><td>6,800,000₮</td></tr>
+                <tr><td>4</td><td>Итали (Ром - Венеци)</td><td>9 хоног</td><td>5,900,000₮</td></tr>
+                <tr><td>5</td><td>Турк (Каппадоки)</td><td>6 хоног</td><td>3,800,000₮</td></tr>
+                <tr><td>6</td><td>Египет (Пирамид)</td><td>7 хоног</td><td>4,100,000₮</td></tr>
+                <tr><td>7</td><td>Франц (Парис)</td><td>5 хоног</td><td>5,200,000₮</td></tr>
+                <tr><td>8</td><td>Бали (Индонези)</td><td>12 хоног</td><td>3,500,000₮</td></tr>
+                <tr><td>9</td><td>Солонгос (Сөүл)</td><td>6 хоног</td><td>2,800,000₮</td></tr>
+                <tr><td>10</td><td>Монгол (Хөвсгөл)</td><td>4 хоног</td><td>850,000₮</td></tr>
+            </tbody>
+        </table>
+
+        <div class="booking-form">
+            <h2>Одоо захиалга өгөх</h2>
+            <form action="#">
+                <div class="form-group">
+                    <label>Таны бүтэн нэр:</label>
+                    <input type="text" placeholder="Нэрээ энд бичнэ үү..." required>
+                </div>
+                <div class="form-group">
+                    <label>Утасны дугаар:</label>
+                    <input type="tel" placeholder="9911...." required>
+                </div>
+                <div class="form-group">
+                    <label>Аяллын чиглэл сонгох:</label>
+                    <select required>
+                        <option value="">-- Сонгоно уу --</option>
+                        <option>Япон (Токио - Киото)</option>
+                        <option>Тайланд (Пхукет арал)</option>
+                        <option>Швейцар (Альпийн нуруу)</option>
+                        <option>Итали (Ром - Венеци)</option>
+                        <option>Турк (Каппадоки)</option>
+                        <option>Египет (Пирамид)</option>
+                        <option>Франц (Парис)</option>
+                        <option>Бали (Индонези)</option>
+                        <option>Солонгос (Сөүл)</option>
+                        <option>Монгол (Хөвсгөл)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Зорчигчдын тоо:</label>
+                    <input type="number" min="1" value="1">
+                </div>
+                <div class="form-group">
+                    <label>Нэмэлт хүсэлт:</label>
+                    <textarea rows="4" placeholder="Тусгай хүсэлт байвал энд бичнэ үү..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">ЗАХИАЛГА ИЛГЭЭХ</button>
+            </form>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #666;">
+        <p>&copy; 2026 Nomad Travel LLC. Бүх эрх хуулиар хамгаалагдсан.</p>
+    </footer>
+
+</body>
+</html>
